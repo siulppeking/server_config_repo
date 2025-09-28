@@ -6,7 +6,7 @@ springdoc:
     enabled: false
     
 server:
-  port: 48152
+  port: 11090
   
 custom:
   activeprofileName: Production
